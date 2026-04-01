@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MPCB - Pollution Control Board | Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    </head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>🌿 E-Pollution: MPCB Grievance System</h1>
+            </div>
+            <nav>
+                <a href="index.html" class="active">Home</a>
+                <a href="complaint.html">File Complaint</a>
+                <a href="track.html">Track Status</a>
+                <a href="awareness.html">Awareness</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h2>Your Partner in a Cleaner, Greener Maharashtra</h2>
+                <p>Report pollution issues instantly and join us in our mission to protect the environment. Every complaint matters in building a sustainable future.</p>
+                <a href="complaint.html" class="btn btn-primary">Report an Issue Now →</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <h3>10,000+</h3>
+                    <p>Complaints Resolved</p>
+                </div>
+                <div class="stat">
+                    <h3>500+</h3>
+                    <p>Cities Covered</p>
+                </div>
+                <div class="stat">
+                    <h3>24/7</h3>
+                    <p>Support Available</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="features">
+            <div class="container">
+                <h2 class="section-title">How We Help You</h2>
+                <div class="feature-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">📝</div>
+                        <h3>Easy Complaint Filing</h3>
+                        <p>Submit pollution complaints in minutes with our simple, user-friendly form.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🔍</div>
+                        <h3>Real-time Tracking</h3>
+                        <p>Track your complaint status instantly with unique complaint ID.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📚</div>
+                        <h3>Environmental Awareness</h3>
+                        <p>Access resources and tips to contribute to a cleaner environment.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">⚡</div>
+                        <h3>Quick Response</h3>
+                        <p>Our team ensures swift action on all reported grievances.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="pollution-types">
+            <div class="container">
+                <h2 class="section-title">Types of Pollution You Can Report</h2>
+                <div class="pollution-grid">
+                    <div class="pollution-item air">
+                        <div class="pollution-icon">🏭</div>
+                        <h3>Air Pollution</h3>
+                        <p>Industrial emissions, vehicle smoke, dust, burning of waste</p>
+                    </div>
+                    <div class="pollution-item water">
+                        <div class="pollution-icon">💧</div>
+                        <h3>Water Pollution</h3>
+                        <p>Industrial waste in rivers, sewage dumping, chemical spills</p>
+                    </div>
+                    <div class="pollution-item land">
+                        <div class="pollution-icon">🗑️</div>
+                        <h3>Land Pollution</h3>
+                        <p>Illegal dumping, plastic waste, hazardous waste disposal</p>
+                    </div>
+                    <div class="pollution-item noise">
+                        <div class="pollution-icon">🔊</div>
+                        <h3>Noise Pollution</h3>
+                        <p>Industrial noise, loudspeakers, construction noise</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>MPCB Grievance System</h4>
+                    <p>Committed to environmental protection and sustainable development in Maharashtra.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <a href="index.html">Home</a>
+                    <a href="complaint.html">File Complaint</a>
+                    <a href="track.html">Track Status</a>
+                    <a href="awareness.html">Awareness</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>📞 Toll Free: 1800-XXX-XXXX</p>
+                    <p>📧 Email: mpcb@grievance.gov.in</p>
+                    <p>📍 Nashik, Maharashtra</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 Community Project, SYBCA, KK Wagh College. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Share Button -->
+    <button class="share-floating-btn" onclick="openShareModal()">
+        📤 Share Website
+    </button>
+
+    <!-- Share Modal -->
+    <div id="shareModal" class="share-modal" onclick="closeModalOnBackground(event)">
+        <div class="share-modal-content">
+            <span class="close-modal" onclick="closeShareModal()">&times;</span>
+            <div style="padding: 30px;">
+                <div style="text-align: center; margin-bottom: 25px;">
+                    <h2 style="color: #2c3e50;">🌿 Share This Website</h2>
+                    <p style="color: #7f8c8d;">Help spread environmental awareness</p>
+                </div>
+
+                <!-- Custom Link Section -->
+                <div class="link-display-box">
+                    <h3 style="margin-bottom: 15px; color: #2c3e50;">Customize Share Link</h3>
+                    <div class="custom-link-input">
+                        <input type="text" id="customLinkName" placeholder="Enter custom name (e.g., mpcb-grievance)" value="mpcb-grievance-system">
+                        <button class="update-link-btn" onclick="updateCustomLink()">Generate Link</button>
+                    </div>
+                    <div class="current-link">
+                        <strong>Your Share Link:</strong><br>
+                        <span id="displayLink">https://mpcb-grievance-system.com</span>
+                    </div>
+                    <button class="copy-btn" onclick="copyCustomLink()">
+                        📋 Copy Share Link
+                    </button>
+                </div>
+
+                <!-- QR Code -->
+                <div class="qr-wrapper">
+                    <h3 style="margin-bottom: 10px;">📱 Scan to Visit</h3>
+                    <div id="shareQRCode"></div>
+                    <p style="font-size: 12px; color: #6c757d; margin-top: 10px;">
+                        Scan QR code with your phone
+                    </p>
+                </div>
+
+                <!-- Social Media Share -->
+                <div>
+                    <h3 style="margin-bottom: 15px;">Share on Social Media</h3>
+                    <div class="social-share-grid">
+                        <button class="social-share-btn facebook-share" onclick="shareOnFacebook()">
+                            📘 Facebook
+                        </button>
+                        <button class="social-share-btn twitter-share" onclick="shareOnTwitter()">
+                            🐦 Twitter
+                        </button>
+                        <button class="social-share-btn whatsapp-share" onclick="shareOnWhatsApp()">
+                            💬 WhatsApp
+                        </button>
+                        <button class="social-share-btn email-share" onclick="shareByEmail()">
+                            📧 Email
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="toastMessage" class="toast-message">
+        ✅ Link copied to clipboard!
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script>
+        // Default website URL
+        let currentShareUrl = "https://mpcb-grievance-system.com";
+        
+        // Update the display link
+        function updateCustomLink() {
+            let customName = document.getElementById('customLinkName').value.trim();
+            
+            // Remove spaces and special characters
+            customName = customName.toLowerCase().replace(/[^a-z0-9-]/g, '-');
+            
+            if (customName === "") {
+                customName = "mpcb-grievance-system";
+            }
+            
+            // Create custom URL
+            currentShareUrl = `https://${customName}.com`;
+            document.getElementById('displayLink').textContent = currentShareUrl;
+            
+            // Update QR code
+            updateQRCode(currentShareUrl);
+            
+            showToast('Link updated successfully!');
+        }
+        
+        // Copy custom link
+        function copyCustomLink() {
+            navigator.clipboard.writeText(currentShareUrl).then(() => {
+                showToast('Link copied to clipboard!');
+            }).catch(() => {
+                alert('Failed to copy link. Please select and copy manually.');
+            });
+        }
+        
+        // Update QR code
+        function updateQRCode(url) {
+            const qrContainer = document.getElementById('shareQRCode');
+            qrContainer.innerHTML = '';
+            new QRCode(qrContainer, {
+                text: url,
+                width: 150,
+                height: 150,
+                colorDark: "#000000",
+                colorLight: "#ffffff",
+                correctLevel: QRCode.CorrectLevel.H
+            });
+        }
+        
+        // Modal functions
+        function openShareModal() {
+            document.getElementById('shareModal').style.display = 'flex';
+            document.body.style.overflow = 'hidden';
+            // Reset to default link
+            currentShareUrl = "https://mpcb-grievance-system.com";
+            document.getElementById('displayLink').textContent = currentShareUrl;
+            document.getElementById('customLinkName').value = "mpcb-grievance-system";
+            updateQRCode(currentShareUrl);
+        }
+        
+        function closeShareModal() {
+            document.getElementById('shareModal').style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+        
+        function closeModalOnBackground(event) {
+            if (event.target === document.getElementById('shareModal')) {
+                closeShareModal();
+            }
+        }
+        
+        function showToast(message = '✅ Link copied to clipboard!') {
+            const toast = document.getElementById('toastMessage');
+            toast.textContent = message;
+            toast.style.display = 'block';
+            setTimeout(() => {
+                toast.style.display = 'none';
+            }, 2000);
+        }
+        
+        // Social media share functions
+        function shareOnFacebook() {
+            const url = encodeURIComponent(currentShareUrl);
+            window.open(`https://www.facebook.com/sharer/sharer.php?u=${url}`, '_blank', 'width=600,height=400');
+        }
+        
+        function shareOnTwitter() {
+            const url = encodeURIComponent(currentShareUrl);
+            const text = encodeURIComponent('Report pollution issues with MPCB Grievance System - Join us in making Maharashtra cleaner! 🌿');
+            window.open(`https://twitter.com/intent/tweet?text=${text}&url=${url}`, '_blank', 'width=600,height=400');
+        }
+        
+        function shareOnWhatsApp() {
+            const text = encodeURIComponent(`Check out MPCB Grievance System - Report pollution issues easily! ${currentShareUrl}`);
+            window.open(`https://wa.me/?text=${text}`, '_blank');
+        }
+        
+        function shareByEmail() {
+            const subject = encodeURIComponent('MPCB Grievance System - Report Pollution Issues');
+            const body = encodeURIComponent(`Hi,\n\nI wanted to share this important platform where you can report pollution issues in Maharashtra.\n\nWebsite: ${currentShareUrl}\n\nTogether we can make our environment cleaner! 🌿\n\nRegards`);
+            window.location.href = `mailto:?subject=${subject}&body=${body}`;
+        }
+        
+        // Close modal with Escape key
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'Escape') {
+                closeShareModal();
+            }
+        });
+        
+        // Initialize QR code
+        updateQRCode(currentShareUrl);
+    </script>
+</body>
+</html>
